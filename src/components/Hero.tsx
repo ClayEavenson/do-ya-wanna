@@ -335,8 +335,8 @@ export default function Hero() {
                 <AppleSVG />
                 <AndroidSVG />
                 <span style={{ fontSize: "13px" }}>
-                  Private beta for iPhone and Android. Updates about access,
-                  without the noise.
+                  Available through the private beta for iPhone and Android,
+                  ahead of the App Store and Google Play launch.
                 </span>
               </div>
             </div>

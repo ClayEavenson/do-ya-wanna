@@ -5,31 +5,31 @@ const CORE_BULLETS = [
   "Built for iPhone and Android — ad-free in the private beta",
 ];
 
-const RECENT_ADDITIONS = [
+const FEATURES = [
   {
     label: "Photo invitations",
     detail:
-      "Attach a photo to an Advanced Wanna for recipients to view for free; combined photo/video selection is pending device verification.",
+      "Add a photo to an Advanced Wanna. Recipients can view it for free.",
   },
   {
     label: "Short video invitations (up to 10 seconds)",
     detail:
-      "Record a short invitation clip for an Advanced Wanna; currently pending paired-phone beta verification.",
+      "Record a personal video invitation with Wanna Advanced.",
   },
   {
     label: "Optional sender reply reactions",
     detail:
-      "Acknowledge an invitee’s answer without starting a chat thread; currently in beta testing.",
+      "React to an invitee’s answer with a quick emoji.",
   },
   {
     label: "Home-screen widgets & unread badges",
     detail:
-      "Quick-send, waiting-on-you and active-plan widgets plus unread badges; in internal iPhone TestFlight and Android testing builds.",
+      "Start a Wanna, see invitations waiting for your reply, and check active plans from your home screen. The app icon shows your unread count.",
   },
   {
     label: "Reply-deadline countdowns & reminders",
     detail:
-      "Live deadline countdowns and final-window reminders for unanswered invitees; in development, pending release verification.",
+      "See how much time is left to reply. Invitees who haven’t answered get a reminder before the deadline.",
   },
 ];
 
@@ -120,7 +120,6 @@ export default function Trust() {
           </ul>
         </div>
 
-        {/* ── Right: concise recent additions card ── */}
         <div
           style={{
             background: "#FFFFFF",
@@ -142,7 +141,7 @@ export default function Trust() {
               color: "#0D1012",
             }}
           >
-            In testing &amp; in development
+            Available now in Wanna
           </h3>
 
           <ul
@@ -157,7 +156,7 @@ export default function Trust() {
               color: "#0D1012",
             }}
           >
-            {RECENT_ADDITIONS.map(({ label, detail }) => (
+            {FEATURES.map(({ label, detail }) => (
               <li
                 key={label}
                 style={{

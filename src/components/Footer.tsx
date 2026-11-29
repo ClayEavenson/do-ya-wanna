@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Footer() {
   return (
-    <footer style={{ borderTop: "1px solid #D9DDD5" }}>
+    <footer style={{ background: "#F5F7F2", borderTop: "1px solid #D9DDD5" }}>
       <div
         style={{
           maxWidth: "1160px",
@@ -10,24 +10,38 @@ export default function Footer() {
           padding: "24px clamp(20px,4.5vw,32px)",
           display: "flex",
           alignItems: "center",
-          gap: "10px",
+          gap: "12px",
           flexWrap: "wrap",
         }}
       >
-        {/* App icon in footer — dark icon on light bg ✓ */}
+        {/* Approved app icon from ask-refined/icon.png */}
         <Image
-          src="/brand/app-icon-512.png"
+          src="/brand/icon.png"
           alt=""
           aria-hidden="true"
-          width={24}
-          height={24}
+          width={28}
+          height={28}
+          style={{ borderRadius: "6px", flexShrink: 0 }}
         />
-        <span style={{ fontSize: "14px", fontWeight: 700 }}>Do Ya Wanna?</span>
+        <span style={{ fontSize: "14px", fontWeight: 800, color: "#0D1012" }}>
+          Do Ya Wanna?
+        </span>
+        <a
+          href="#plans"
+          style={{
+            fontSize: "13.5px",
+            fontWeight: 600,
+            color: "#596269",
+            textDecoration: "none",
+          }}
+        >
+          Plans
+        </a>
         <span
           style={{
             marginLeft: "auto",
             fontSize: "13px",
-            color: "#697278",
+            color: "#596269",
             whiteSpace: "nowrap",
           }}
         >

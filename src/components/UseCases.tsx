@@ -20,14 +20,14 @@ function Pill({ text }: { text: string }) {
   return (
     <span
       style={{
-        background: "#FFFFFF",
+        background: "#F5F7F2",
         border: "1px solid #D9DDD5",
         borderRadius: "999px",
         padding: "13px 22px",
         fontSize: "16px",
         fontWeight: 600,
         whiteSpace: "nowrap",
-        color: "#171B1E",
+        color: "#0D1012",
         flexShrink: 0,
       }}
     >
@@ -41,7 +41,15 @@ export default function ComingSoonMarquee() {
   const row2 = [...ROW_2, ...ROW_2];
 
   return (
-    <section style={{ padding: "clamp(48px,9vw,72px) 0", overflow: "hidden" }}>
+    <section
+      style={{
+        background: "#FFFFFF",
+        borderTop: "1px solid #D9DDD5",
+        borderBottom: "1px solid #D9DDD5",
+        padding: "clamp(48px,9vw,72px) 0",
+        overflow: "hidden",
+      }}
+    >
       <div
         style={{
           maxWidth: "1160px",
@@ -56,7 +64,7 @@ export default function ComingSoonMarquee() {
             fontSize: "12px",
             fontWeight: 800,
             letterSpacing: "1.8px",
-            color: "#697278",
+            color: "#596269",
           }}
         >
           COMING SOON
@@ -67,6 +75,7 @@ export default function ComingSoonMarquee() {
             fontSize: "clamp(26px,6.4vw,34px)",
             fontWeight: 900,
             letterSpacing: "-0.5px",
+            color: "#0D1012",
             textWrap: "pretty",
           } as React.CSSProperties}
         >

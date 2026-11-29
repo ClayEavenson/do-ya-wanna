@@ -5,11 +5,11 @@ const CARDS = [
   },
   {
     tag: "GET CLEAR REPLIES",
-    body: "Yes, No, Maybe or Let’s Talk. See who has answered and who is still deciding.",
+    body: "Yes, No, Maybe, Let’s Talk, or a custom reply. See who has answered and who is still deciding.",
   },
   {
     tag: "KNOW WHO’S IN",
-    body: "Keep the headcount in view, including the organizer. Set a capacity when spaces are limited.",
+    body: "Keep the headcount in view, including the organizer. Set a capacity when spaces are limited, or edit details later with change alerts.",
   },
 ];
 
@@ -36,7 +36,7 @@ export default function SimpleQuestions() {
             fontSize: "12px",
             fontWeight: 800,
             letterSpacing: "1.8px",
-            color: "#697278",
+            color: "#596269",
           }}
         >
           SIMPLE QUESTIONS. EVERY DAY.
@@ -48,6 +48,7 @@ export default function SimpleQuestions() {
             lineHeight: 1.15,
             fontWeight: 900,
             letterSpacing: "-0.5px",
+            color: "#0D1012",
           }}
         >
           Simple questions, every day.
@@ -57,7 +58,7 @@ export default function SimpleQuestions() {
             margin: "0 0 clamp(28px,6vw,42px)",
             fontSize: "clamp(15px,4vw,17px)",
             lineHeight: 1.55,
-            color: "#697278",
+            color: "#596269",
             maxWidth: "56ch",
           }}
         >
@@ -78,7 +79,7 @@ export default function SimpleQuestions() {
             <div
               key={tag}
               style={{
-                background: "#F7F8F4",
+                background: "#F5F7F2",
                 border: "1px solid #D9DDD5",
                 borderRadius: "20px",
                 padding: "clamp(18px,4vw,24px)",
@@ -91,7 +92,7 @@ export default function SimpleQuestions() {
                 style={{
                   width: "max-content",
                   background: "#B8FF3D",
-                  color: "#171B1E",
+                  color: "#0D1012",
                   fontSize: "10.5px",
                   fontWeight: 800,
                   letterSpacing: "1px",
@@ -106,7 +107,7 @@ export default function SimpleQuestions() {
                   margin: "4px 0 0",
                   fontSize: "16px",
                   lineHeight: 1.5,
-                  color: "#697278",
+                  color: "#596269",
                 }}
               >
                 {body}

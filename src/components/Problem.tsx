@@ -21,7 +21,7 @@ export default function WhyThis() {
             fontSize: "12px",
             fontWeight: 800,
             letterSpacing: "1.8px",
-            color: "#697278",
+            color: "#596269",
           }}
         >
           WHY THIS?
@@ -33,6 +33,7 @@ export default function WhyThis() {
             lineHeight: 1.15,
             fontWeight: 900,
             letterSpacing: "-0.5px",
+            color: "#0D1012",
             textWrap: "pretty",
           } as React.CSSProperties}
         >
@@ -43,7 +44,7 @@ export default function WhyThis() {
             margin: 0,
             fontSize: "clamp(15px,4vw,17px)",
             lineHeight: 1.55,
-            color: "#697278",
+            color: "#596269",
             maxWidth: "46ch",
           }}
         >
@@ -74,7 +75,7 @@ export default function WhyThis() {
             height="26"
             viewBox="0 0 24 24"
             fill="none"
-            stroke="#171B1E"
+            stroke="#0D1012"
             strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -90,6 +91,7 @@ export default function WhyThis() {
               fontSize: "clamp(22px,5.5vw,28px)",
               fontWeight: 900,
               letterSpacing: "-0.4px",
+              color: "#0D1012",
             }}
           >
             DO YA WANNA?
@@ -99,7 +101,7 @@ export default function WhyThis() {
               margin: 0,
               fontSize: "15.5px",
               fontWeight: 600,
-              color: "#697278",
+              color: "#596269",
             }}
           >
             Your people. Their answers. One clear plan.

@@ -11,7 +11,7 @@ const archivo = Archivo({
 
 // ── URLs ──────────────────────────────────────────────────────────────────────
 const SITE_URL = "https://www.doyawanna.app";
-const OG_IMAGE = `${SITE_URL}/og/do-ya-wanna-teaser-v1.png`;
+const OG_IMAGE = `${SITE_URL}/og/wanna-share.png`;
 
 // ── Copy ──────────────────────────────────────────────────────────────────────
 // Standard SEO description (longer — used for <meta name="description">)
@@ -23,7 +23,7 @@ const SOCIAL_DESCRIPTION =
   "Simple invitations. Quick RSVPs. Clear headcounts. Meet Wanna for iPhone and Android. Join the private beta.";
 
 const TITLE = "Do Ya Wanna? — Simple Questions. Clear Headcounts.";
-const IMAGE_ALT = "Do Ya Wanna? — We're changing what happens next.";
+const IMAGE_ALT = "Wanna? — Simple questions. Simple replies. A clear headcount.";
 
 // ── Metadata export ───────────────────────────────────────────────────────────
 export const metadata: Metadata = {
@@ -70,10 +70,10 @@ export const metadata: Metadata = {
     // No twitter:site or twitter:creator — no username to supply
   },
 
-  // Favicon / touch icon (unchanged)
+  // Favicon / touch icon — approved app icon from ask-refined/icon.png
   icons: {
-    icon: "/brand/app-icon-512.png",
-    apple: "/brand/app-icon-512.png",
+    icon: "/brand/icon.png",
+    apple: "/brand/icon.png",
   },
 };
 

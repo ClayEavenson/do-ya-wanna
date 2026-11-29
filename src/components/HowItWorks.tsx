@@ -30,9 +30,7 @@ export default function BetaProcess() {
   return (
     <section
       style={{
-        background: "#FFFFFF",
-        borderTop: "1px solid #D9DDD5",
-        borderBottom: "1px solid #D9DDD5",
+        background: "#F5F7F2",
       }}
     >
       <div
@@ -49,7 +47,7 @@ export default function BetaProcess() {
             fontSize: "12px",
             fontWeight: 800,
             letterSpacing: "1.8px",
-            color: "#697278",
+            color: "#596269",
           }}
         >
           PRIVATE BETA
@@ -60,6 +58,7 @@ export default function BetaProcess() {
             fontSize: "clamp(26px,6.4vw,34px)",
             fontWeight: 900,
             letterSpacing: "-0.5px",
+            color: "#0D1012",
             textWrap: "pretty",
           } as React.CSSProperties}
         >
@@ -95,7 +94,7 @@ export default function BetaProcess() {
                   justifyContent: "center",
                   fontWeight: 800,
                   fontSize: "16px",
-                  color: "#171B1E",
+                  color: "#0D1012",
                   flexShrink: 0,
                 }}
               >
@@ -106,6 +105,7 @@ export default function BetaProcess() {
                   fontSize: "16px",
                   fontWeight: 800,
                   letterSpacing: "0.8px",
+                  color: "#0D1012",
                 }}
               >
                 {label}
@@ -115,7 +115,7 @@ export default function BetaProcess() {
                   margin: 0,
                   fontSize: "15px",
                   lineHeight: 1.5,
-                  color: "#697278",
+                  color: "#596269",
                 }}
               >
                 {body}

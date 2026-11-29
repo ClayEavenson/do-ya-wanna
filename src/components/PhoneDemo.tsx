@@ -91,7 +91,7 @@ export default function PhoneDemo() {
           style={{
             flex: 1,
             borderRadius: "clamp(28px, 9%, 40px)",
-            background: "#0B0D0E",
+            background: "#0D1012",
             overflow: "hidden",
             display: "flex",
             flexDirection: "column",
@@ -106,7 +106,7 @@ export default function PhoneDemo() {
             fill
             sizes="310px"
             preload
-            style={{ objectFit: "contain", background: "#F7F8F4" }}
+            style={{ objectFit: "contain", background: "#F5F7F2" }}
           />
         </div>
       </div>

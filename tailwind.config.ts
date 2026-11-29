@@ -4,15 +4,15 @@ const config: Config = {
   content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     extend: {
-      // Exact brand hex values — never approximate
+      // Exact active light palette from do-ya-wanna-app/src/constants/brand.ts
       colors: {
         lime: { DEFAULT: "#B8FF3D", hover: "#A9EF2C" },
-        gunmetal: "#171B1E",
-        "near-black": "#0B0D0E",
-        "soft-white": "#F7F8F4",
-        steel: "#697278",
+        gunmetal: "#0D1012",
+        "near-black": "#0D1012",
+        "soft-white": "#F5F7F2",
+        steel: "#596269",
         border: "#D9DDD5",
-        placeholder: "#9AA29F",
+        placeholder: "#697278",
       },
       maxWidth: {
         content: "1160px",

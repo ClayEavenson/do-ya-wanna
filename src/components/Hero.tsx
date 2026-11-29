@@ -34,9 +34,9 @@ const inputStyle: React.CSSProperties = {
   padding: "14px 15px",
   border: "1px solid #D9DDD5",
   borderRadius: "12px",
-  background: "#F7F8F4",
+  background: "#F5F7F2",
   font: "500 15px var(--font-archivo), sans-serif",
-  color: "#171B1E",
+  color: "#0D1012",
   minWidth: 0,
   minHeight: "44px",
   width: "100%",
@@ -101,41 +101,21 @@ export default function Hero() {
             fontSize: "12px",
             fontWeight: 800,
             letterSpacing: "1.8px",
-            color: "#697278",
+            color: "#596269",
           }}
         >
           PRIVATE BETA
         </p>
 
-        {/* Brand row: wordmark + app-icon as ? punctuation — dark icon on light bg ✓ */}
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: "clamp(10px,2.6vw,16px)",
-          }}
-        >
-          <div style={{ flex: "1 1 auto", minWidth: 0, maxWidth: "450px" }}>
-            <Image
-              src="/brand/wordmark-words-only.png"
-              alt="Do Ya Wanna"
-              width={1259}
-              height={131}
-              priority
-              style={{ width: "100%", height: "auto", display: "block" }}
-            />
-          </div>
+        {/* Approved light lockup — preserves 2000×430 aspect ratio */}
+        <div style={{ maxWidth: "320px" }}>
           <Image
-            src="/brand/app-icon-512.png"
-            alt="?"
-            width={62}
-            height={62}
+            src="/brand/lockup-light.png"
+            alt="Wanna?"
+            width={2000}
+            height={430}
             priority
-            style={{
-              flexShrink: 0,
-              width: "clamp(42px,11.5vw,62px)",
-              height: "clamp(42px,11.5vw,62px)",
-            }}
+            style={{ width: "100%", height: "auto", display: "block" }}
           />
         </div>
 
@@ -146,6 +126,7 @@ export default function Hero() {
             lineHeight: 1.12,
             fontWeight: 800,
             letterSpacing: "-0.5px",
+            color: "#0D1012",
             textWrap: "pretty",
           } as React.CSSProperties}
         >
@@ -157,7 +138,7 @@ export default function Hero() {
             margin: "0 0 24px",
             fontSize: "clamp(16px,4.2vw,18px)",
             lineHeight: 1.55,
-            color: "#697278",
+            color: "#596269",
             maxWidth: "46ch",
           }}
         >
@@ -194,7 +175,7 @@ export default function Hero() {
                   margin: "0 0 6px",
                   fontSize: "21px",
                   fontWeight: 800,
-                  color: "#171B1E",
+                  color: "#0D1012",
                 }}
               >
                 You&apos;re on the list.
@@ -204,7 +185,7 @@ export default function Hero() {
                   margin: 0,
                   fontSize: "15px",
                   fontWeight: 500,
-                  color: "#171B1E",
+                  color: "#0D1012",
                 }}
               >
                 Thanks {successName} — we&apos;ll tell {successEmail} before we
@@ -317,7 +298,7 @@ export default function Hero() {
                     border: "none",
                     borderRadius: "12px",
                     background: "#B8FF3D",
-                    color: "#171B1E",
+                    color: "#0D1012",
                     font: "800 15px var(--font-archivo), sans-serif",
                     cursor: loading ? "wait" : "pointer",
                     minHeight: "44px",
@@ -334,7 +315,7 @@ export default function Hero() {
                     margin: "10px 0 0",
                     fontSize: "13.5px",
                     fontWeight: 500,
-                    color: "#dc2626",
+                    color: "#B42318",
                   }}
                 >
                   {error}
@@ -348,7 +329,7 @@ export default function Hero() {
                   alignItems: "center",
                   gap: "8px",
                   marginTop: "13px",
-                  color: "#697278",
+                  color: "#596269",
                 }}
               >
                 <AppleSVG />

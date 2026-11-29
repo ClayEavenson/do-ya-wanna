@@ -7,7 +7,7 @@ export default function Header() {
         position: "sticky",
         top: 0,
         zIndex: 50,
-        background: "#F7F8F4",
+        background: "#F5F7F2",
         borderBottom: "1px solid #D9DDD5",
       }}
     >
@@ -15,51 +15,82 @@ export default function Header() {
         style={{
           maxWidth: "1160px",
           margin: "0 auto",
-          padding: "12px clamp(16px,4vw,32px)",
+          padding: "12px clamp(12px,4vw,32px)",
           display: "flex",
           alignItems: "center",
-          gap: "10px",
+          gap: "clamp(8px,2.5vw,18px)",
         }}
       >
-        <Image
-          src="/brand/app-icon-512.png"
-          alt="Do Ya Wanna?"
-          width={36}
-          height={36}
-          priority
-          style={{ flexShrink: 0 }}
-        />
-        <span
-          style={{
-            fontSize: "clamp(15px,4vw,17px)",
-            fontWeight: 800,
-            letterSpacing: "-0.2px",
-            whiteSpace: "nowrap",
-          }}
-        >
-          Do Ya Wanna?
-        </span>
         <a
-          href="#invite"
-          id="header-cta"
-          className="btn-dark"
+          href="#"
+          aria-label="Wanna? home"
           style={{
-            marginLeft: "auto",
-            fontSize: "clamp(13px,3.4vw,14px)",
-            fontWeight: 800,
-            textDecoration: "none",
-            background: "#171B1E",
-            color: "#F7F8F4",
-            padding: "11px 16px",
-            borderRadius: "12px",
-            whiteSpace: "nowrap",
-            minHeight: "44px",
             display: "inline-flex",
             alignItems: "center",
+            flexShrink: 0,
+            textDecoration: "none",
           }}
         >
-          Get Early Access
+          <Image
+            src="/brand/lockup-light.png"
+            alt="Wanna?"
+            width={2000}
+            height={430}
+            priority
+            style={{
+              height: "clamp(20px,5.5vw,30px)",
+              width: "auto",
+              display: "block",
+            }}
+          />
         </a>
+        <nav
+          aria-label="Primary"
+          style={{
+            marginLeft: "auto",
+            display: "flex",
+            alignItems: "center",
+            gap: "clamp(8px,2.5vw,18px)",
+          }}
+        >
+          <a
+            href="#plans"
+            id="header-plans"
+            style={{
+              fontSize: "clamp(12.5px,3.4vw,14px)",
+              fontWeight: 700,
+              textDecoration: "none",
+              color: "#0D1012",
+              padding: "10px 4px",
+              whiteSpace: "nowrap",
+              minHeight: "44px",
+              display: "inline-flex",
+              alignItems: "center",
+            }}
+          >
+            Plans
+          </a>
+          <a
+            href="#invite"
+            id="header-cta"
+            className="btn-dark"
+            style={{
+              fontSize: "clamp(12px,3.4vw,14px)",
+              fontWeight: 800,
+              textDecoration: "none",
+              background: "#0D1012",
+              color: "#F5F7F2",
+              padding: "10px clamp(11px,3.5vw,16px)",
+              borderRadius: "12px",
+              whiteSpace: "nowrap",
+              minHeight: "44px",
+              display: "inline-flex",
+              alignItems: "center",
+            }}
+          >
+            Get Early Access
+          </a>
+        </nav>
       </div>
     </header>
   );

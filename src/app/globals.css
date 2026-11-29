@@ -9,34 +9,34 @@ html {
 
 body {
   margin: 0;
-  background: #f7f8f4;
-  color: #171b1e;
+  background: #f5f7f2;
+  color: #0d1012;
   font-family: var(--font-archivo), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 a {
-  color: #171b1e;
+  color: #0d1012;
 }
 
 a:hover {
-  color: #697278;
+  color: #596269;
 }
 
 /* ── Brand interactions ── */
 ::selection {
   background: #b8ff3d;
-  color: #171b1e;
+  color: #0d1012;
 }
 
 input::placeholder,
 textarea::placeholder {
-  color: #9aa29f;
+  color: #697278;
 }
 
 :focus-visible {
-  outline: 2px solid #171b1e;
+  outline: 2px solid #0d1012;
   outline-offset: 2px;
 }
 
@@ -45,7 +45,7 @@ textarea::placeholder {
   transition: background 0.15s ease, color 0.15s ease;
 }
 .btn-dark:hover {
-  background: #0b0d0e !important;
+  background: #0d1012 !important;
   color: #b8ff3d !important;
 }
 .btn-dark:active {
@@ -65,7 +65,20 @@ textarea::placeholder {
 
 /* ── Privacy toggle inactive button hover ── */
 .toggle-inactive:hover {
-  color: #171b1e !important;
+  color: #0d1012 !important;
+}
+
+/* ── Plans grid: stacked on mobile, side-by-side on desktop ── */
+.plans-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(16px, 3vw, 24px);
+}
+
+@media (min-width: 768px) {
+  .plans-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* ── Use-case marquee animations ── */

@@ -1,13 +1,10 @@
 import Image from "next/image";
 
-// PosterCTA — near-black (#0B0D0E) dark background
-// H2: DO YA WANNA KNOW FIRST? (text-transform: uppercase in CSS)
-// Body: Join the private beta list. We'll tell you before we tell everybody else.
-// Button: YES, I WANNA KNOW → #invite
-// Right: bare lime ? (question-mark-lime.png) — ALLOWED on dark background ✓
+// PosterCTA — dark surface (#0D1012) matching brandPalettes.dark
+// Uses approved dark-surface symbol (/brand/symbol-dark.png) with preserved 1:1 proportions.
 export default function PosterCTA() {
   return (
-    <section style={{ background: "#0B0D0E", borderTop: "1px solid #D9DDD5" }}>
+    <section style={{ background: "#0D1012", borderTop: "1px solid #D9DDD5" }}>
       <div
         style={{
           maxWidth: "1160px",
@@ -29,7 +26,7 @@ export default function PosterCTA() {
               lineHeight: 1.05,
               fontWeight: 900,
               letterSpacing: "-1px",
-              color: "#F7F8F4",
+              color: "#F5F7F2",
               textTransform: "uppercase",
               textWrap: "pretty",
             } as React.CSSProperties}
@@ -88,7 +85,7 @@ export default function PosterCTA() {
                 letterSpacing: "0.4px",
               }}
             >
-              COMING TO IPHONE AND ANDROID
+              PRIVATE BETA FOR IPHONE AND ANDROID
             </span>
           </div>
 
@@ -100,7 +97,7 @@ export default function PosterCTA() {
               display: "inline-flex",
               alignItems: "center",
               background: "#B8FF3D",
-              color: "#171B1E",
+              color: "#0D1012",
               fontSize: "16px",
               fontWeight: 800,
               padding: "16px 28px",
@@ -113,7 +110,7 @@ export default function PosterCTA() {
           </a>
         </div>
 
-        {/* Bare lime ? — ALLOWED on this dark background only ✓ */}
+        {/* Approved dark-surface symbol — preserves 1:1 aspect ratio */}
         <div
           style={{
             display: "flex",
@@ -122,14 +119,14 @@ export default function PosterCTA() {
           }}
         >
           <Image
-            src="/brand/question-mark-lime.png"
+            src="/brand/symbol-dark.png"
             alt=""
             aria-hidden="true"
-            width={119}
-            height={150}
+            width={1024}
+            height={1024}
             style={{
-              height: "clamp(130px,26vw,230px)",
-              width: "auto",
+              width: "clamp(130px,24vw,210px)",
+              height: "auto",
             }}
           />
         </div>

@@ -53,6 +53,7 @@ export default function StoreLinks() {
           <Image
             src={store.badge}
             alt={store.label}
+            className={store.name === "Google Play" ? "google-play-badge" : undefined}
             width={store.badgeWidth}
             height={store.badgeHeight}
             unoptimized

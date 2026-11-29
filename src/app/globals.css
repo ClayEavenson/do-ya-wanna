@@ -88,7 +88,7 @@ a:hover {
 }
 
 /* Google's source image includes clear space around its 168px-tall badge. */
-.store-link img[src$="/google-play-badge.png"] {
+.store-link .google-play-badge {
   height: calc(40px * 250 / 168);
 }
 

@@ -30,11 +30,6 @@ a:hover {
   color: #0d1012;
 }
 
-input::placeholder,
-textarea::placeholder {
-  color: #697278;
-}
-
 :focus-visible {
   outline: 2px solid #0d1012;
   outline-offset: 2px;
@@ -52,22 +47,6 @@ textarea::placeholder {
   transform: translateY(1px);
 }
 
-/* ── Lime action buttons (form submit, poster CTA) ── */
-.btn-lime {
-  transition: background 0.15s ease;
-}
-.btn-lime:hover {
-  background: #a9ef2c !important;
-}
-.btn-lime:active {
-  transform: translateY(1px);
-}
-
-/* ── Privacy toggle inactive button hover ── */
-.toggle-inactive:hover {
-  color: #0d1012 !important;
-}
-
 /* ── Plans grid: stacked on mobile, side-by-side on desktop ── */
 .plans-grid {
   display: grid;
@@ -81,46 +60,90 @@ textarea::placeholder {
   }
 }
 
-/* ── Use-case marquee animations ── */
-@keyframes dyw-marq {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+#download {
+  scroll-margin-top: 84px;
 }
 
-@keyframes dyw-marq2 {
-  from {
-    transform: translateX(-50%);
-  }
-  to {
-    transform: translateX(0);
-  }
+.store-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
-/* Pause on hover — accessibility */
-.marquee-row:hover {
-  animation-play-state: paused;
+.store-link {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-width: 130px;
+  min-height: 54px;
+  padding: 8px 16px;
+  border: 1px solid #0d1012;
+  border-radius: 12px;
+  background: #0d1012;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.15;
+  text-decoration: none;
 }
 
-/* ── Respect prefers-reduced-motion ── */
+.store-link-action {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+a.store-link:hover {
+  border-color: #0d1012;
+  background: #b8ff3d;
+  color: #0d1012;
+}
+
+.download-banner {
+  background: #0d1012;
+  color: #f5f7f2;
+}
+
+.download-banner-inner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  align-items: center;
+  gap: clamp(32px, 6vw, 48px);
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: clamp(64px, 11vw, 96px) clamp(20px, 4.5vw, 32px);
+}
+
+.download-banner h2 {
+  margin: 0 0 12px;
+  font-size: clamp(34px, 8.5vw, 54px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -1px;
+}
+
+.download-banner p {
+  margin: 0 0 26px;
+  color: #d9ddd5;
+  font-size: clamp(15px, 4vw, 17px);
+}
+
+.download-banner .store-link {
+  border-color: #a6afb5;
+}
+
+.download-banner .store-link:focus-visible {
+  outline-color: #b8ff3d;
+}
+
+.download-banner-symbol {
+  width: clamp(130px, 24vw, 210px);
+  height: auto;
+  justify-self: end;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .marquee-row {
-    animation: none !important;
+  html {
+    scroll-behavior: auto;
   }
-}
-
-/* ── Visually hidden (accessible labels) ── */
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border-width: 0;
 }

@@ -11,7 +11,7 @@ const archivo = Archivo({
 
 // ── URLs ──────────────────────────────────────────────────────────────────────
 const SITE_URL = "https://www.doyawanna.app";
-const OG_IMAGE = `${SITE_URL}/og/wanna-share.png`;
+const OG_IMAGE = `${SITE_URL}/og/wanna.png`;
 
 // ── Copy ──────────────────────────────────────────────────────────────────────
 // Standard SEO description (longer — used for <meta name="description">)
@@ -20,7 +20,7 @@ const SEO_DESCRIPTION =
 
 // Social description — ≤125 characters, used for og:description and twitter:description
 const SOCIAL_DESCRIPTION =
-  "Simple invitations. Quick RSVPs. Clear headcounts. Meet Wanna for iPhone and Android. Join the private beta.";
+  "Send invitations, track RSVPs, and see who’s in. Wanna for iPhone and Android.";
 
 const TITLE = "Do Ya Wanna? — Simple Questions. Clear Headcounts.";
 const IMAGE_ALT = "Wanna? — Simple questions. Simple replies. A clear headcount.";

@@ -71,7 +71,7 @@ export default function Header() {
             Plans
           </a>
           <a
-            href="#invite"
+            href="#download"
             id="header-cta"
             className="btn-dark"
             style={{
@@ -88,7 +88,7 @@ export default function Header() {
               alignItems: "center",
             }}
           >
-            Get Early Access
+            Download
           </a>
         </nav>
       </div>

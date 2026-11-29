@@ -2,7 +2,6 @@ const CORE_BULLETS = [
   "Private or shared results, with no group chat clutter",
   "Notification center for invitations, replies and plan edits",
   "Saved Wannas and one-time or recurring send schedules",
-  "Built for iPhone and Android — ad-free in the private beta",
 ];
 
 const FEATURES = [
@@ -52,7 +51,6 @@ export default function Trust() {
           alignItems: "start",
         }}
       >
-        {/* ── Left: core beta product ── */}
         <div>
           <p
             style={{
@@ -141,7 +139,7 @@ export default function Trust() {
               color: "#0D1012",
             }}
           >
-            Available now in Wanna
+            More ways to plan
           </h3>
 
           <ul

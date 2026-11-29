@@ -47,7 +47,7 @@ export default function Plans() {
       >
         <h2
           style={{
-            margin: "0 0 12px",
+            margin: "0 0 clamp(24px,5vw,36px)",
             fontSize: "clamp(26px,6.4vw,34px)",
             lineHeight: 1.15,
             fontWeight: 900,
@@ -57,18 +57,6 @@ export default function Plans() {
         >
           Wanna plans
         </h2>
-        <p
-          style={{
-            margin: "0 0 clamp(24px,5vw,36px)",
-            fontSize: "clamp(15px,4vw,17px)",
-            lineHeight: 1.55,
-            color: "#596269",
-            maxWidth: "58ch",
-          }}
-        >
-          Wanna Advanced is complimentary during the private beta. Both plans
-          are ad-free, and anyone can reply on Wanna Free.
-        </p>
 
         <div className="plans-grid">
           {PLANS.map((plan) => (

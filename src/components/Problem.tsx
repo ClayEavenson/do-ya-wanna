@@ -54,7 +54,6 @@ export default function WhyThis() {
         </p>
       </div>
 
-      {/* ── Right: minimal teaser card ── */}
       <div style={{ minWidth: 0 }}>
         <div
           style={{

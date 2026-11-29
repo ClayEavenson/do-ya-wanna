@@ -67,36 +67,29 @@ a:hover {
 .store-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  align-items: center;
+  gap: 4px;
 }
 
 .store-link {
   display: inline-flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  min-width: 130px;
-  min-height: 54px;
-  padding: 8px 16px;
-  border: 1px solid #0d1012;
-  border-radius: 12px;
-  background: #0d1012;
-  color: #fff;
-  font-size: 18px;
-  font-weight: 800;
-  line-height: 1.15;
-  text-decoration: none;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
 }
 
-.store-link-action {
-  font-size: 11px;
-  font-weight: 600;
+.store-link img {
+  display: block;
+  width: auto;
+  height: 40px;
 }
 
-a.store-link:hover {
-  border-color: #0d1012;
-  background: #b8ff3d;
-  color: #0d1012;
+/* Google's source image includes clear space around its 168px-tall badge. */
+.store-link img[src$="/google-play-badge.png"] {
+  height: calc(40px * 250 / 168);
 }
 
 .download-banner {
@@ -126,10 +119,6 @@ a.store-link:hover {
   margin: 0 0 26px;
   color: #d9ddd5;
   font-size: clamp(15px, 4vw, 17px);
-}
-
-.download-banner .store-link {
-  border-color: #a6afb5;
 }
 
 .download-banner .store-link:focus-visible {

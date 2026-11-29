@@ -1,14 +1,22 @@
+import Image from "next/image";
+
 const STORES = [
   {
     name: "App Store",
-    action: "Download on the",
+    label: "Download on the App Store",
+    badge: "/brand/app-store-badge.svg",
+    badgeWidth: 120,
+    badgeHeight: 40,
     destination: process.env.WANNA_APP_STORE_URL,
     hostname: "apps.apple.com",
     listing: /(?:^|\/)id\d+\/?$/,
   },
   {
     name: "Google Play",
-    action: "Get it on",
+    label: "Get it on Google Play",
+    badge: "/brand/google-play-badge.png",
+    badgeWidth: 646,
+    badgeHeight: 250,
     destination: process.env.WANNA_GOOGLE_PLAY_URL,
     hostname: "play.google.com",
     listing: /^\/store\/apps\/details$/,
@@ -41,20 +49,23 @@ export default function StoreLinks() {
     <div className="store-links" role="group" aria-label="Download Wanna">
       {STORES.map((store) => {
         const url = listingUrl(store);
-        const label = (
-          <>
-            <span className="store-link-action">{store.action}</span>
-            <span>{store.name}</span>
-          </>
+        const badge = (
+          <Image
+            src={store.badge}
+            alt={store.label}
+            width={store.badgeWidth}
+            height={store.badgeHeight}
+            unoptimized
+          />
         );
 
         return url ? (
           <a key={store.name} className="store-link" href={url}>
-            {label}
+            {badge}
           </a>
         ) : (
           <button key={store.name} className="store-link" type="button" disabled>
-            {label}
+            {badge}
           </button>
         );
       })}
